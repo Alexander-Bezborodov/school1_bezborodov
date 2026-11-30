@@ -82,7 +82,7 @@ try {
 
     DB::execute(
         "UPDATE users__teachers SET key_activation_date = NOW(), key_usage_count = key_usage_count + 1 WHERE access_key = :key",
-        ['key' => $key]
+        [\APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_KEY => $key]
     );
 
     session_start();
