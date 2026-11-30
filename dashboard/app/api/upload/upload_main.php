@@ -80,7 +80,7 @@ if (!$file) {
                 $result_data['error'] = 'Ошибка разбора файла с расписанием';
             else {
                 if ($commonFlag) {
-                    $arrayToDatabase = commonTimeTablesToDatabase($table['data']);
+                    $arrayToDatabase = commonTimeTablesToDatabase($table[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_DATA]);
                 } else {
                     $arrayToDatabase = arrayToDatabase($table['data']);
                 }
