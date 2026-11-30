@@ -1,5 +1,7 @@
 <?php
 
+if (!defined('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT')) { define('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT', 'chat'); }
+
 if (!defined('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_STATUS')) { define('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_STATUS', 'status'); }
 
 if (!defined('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT_ID')) { define('APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT_ID', 'chat_id'); }
@@ -74,7 +76,7 @@ foreach ($users as $user) {
         }
 
         $bot->getTimetable([
-            'chat' => [
+            \APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT => [
                 'id' => $user[\APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT_ID]
             ]
         ], false, $user, true, true);
