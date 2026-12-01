@@ -1,5 +1,7 @@
 <?php
 declare(strict_types=1);
+if (!defined('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_IP')) { define('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_IP', 'ip'); }
+
 if (!defined('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SUCCESS')) { define('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SUCCESS', 'success'); }
 
 if (!defined('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SAMESITE')) { define('APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SAMESITE', 'samesite'); }
@@ -45,7 +47,7 @@ try {
     $ip = $_SERVER['REMOTE_ADDR'];
 
     // таблица auth_attempts(ip, attempts, last_attempt)
-    $attempt = DB::selectOne("SELECT attempts, last_attempt FROM auth_attempts WHERE ip = :ip", ['ip' => $ip]);
+    $attempt = DB::selectOne("SELECT attempts, last_attempt FROM auth_attempts WHERE ip = :ip", [\APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_IP => $ip]);
     $now = time();
 
     if ($attempt) {
