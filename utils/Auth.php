@@ -7,6 +7,8 @@ require_once __DIR__ . "/../functions/core.php";
 
 final class Auth
 {
+    private const FIELD_KEY_ACCOUNT_ID = 'account_id';
+
     private const FIELD_KEY_ROLE = 'role';
 
     private const FIELD_KEY_AUTH_KEY = 'auth_key';
@@ -226,7 +228,7 @@ final class Auth
         }
 
         // Проверяем account_id и его расшифровку
-        if (empty($_COOKIE['account_id']) || self::decrypt((string)$_COOKIE['account_id']) === null) {
+        if (empty($_COOKIE[self::FIELD_KEY_ACCOUNT_ID]) || self::decrypt((string)$_COOKIE['account_id']) === null) {
             $callbackMessage = 'Authorization has expired';
         }
 
