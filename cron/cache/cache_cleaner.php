@@ -43,7 +43,7 @@ function deleteDirectory($dir, &$results) {
         if (is_dir($path)) {
             deleteDirectory($path, $results);
             if (@rmdir($path)) {
-                $results['deleted_dirs']++;
+                $results[\APP_CRON_CACHE_CACHE_CLEANER_PHP_FIELD_KEY_DELETED_DIRS]++;
             } else {
                 $results['errors'][] = "Failed to delete directory: $path";
             }
