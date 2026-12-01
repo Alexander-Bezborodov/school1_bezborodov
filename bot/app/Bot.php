@@ -6,6 +6,8 @@ require_once $_SERVER["DOCUMENT_ROOT"] . "/functions/core.php";
 
 class Bot
 {
+    private const FIELD_KEY_MEDIA = 'media';
+
     private const FIELD_KEY_REGULAR = 'regular';
 
     private const FIELD_KEY_CHAT_ID = 'chat_id';
@@ -572,7 +574,7 @@ class Bot
 
         $media = [
             'type' => 'photo',
-            'media' => 'attach://new_photo',
+            self::FIELD_KEY_MEDIA => 'attach://new_photo',
             self::FIELD_KEY_CAPTION => $newCaption,
             'parse_mode' => 'HTML'
         ];
