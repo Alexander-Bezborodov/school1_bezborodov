@@ -112,7 +112,7 @@ try {
         [
             \APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_EXPIRES => time() + 60 * 60 * 24 * 30,
             \APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_PATH => '/',
-            'httponly' => false,
+            \APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_HTTPONLY => false,
             \APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SECURE => isset($_SERVER['HTTPS']),
             'samesite' => 'Lax'
         ]
