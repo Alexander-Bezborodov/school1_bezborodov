@@ -320,7 +320,7 @@ function getLastListOfTeachers(): array {
 function getLessonsByDate(string $date, string $id): array {
     try {
         $rows = DB::select('SELECT `number`,`time`,`lesson`,`teacher_or_class`,`cabinet` FROM `timetable`
-            WHERE `date`=:date AND `id`=:id ORDER BY `sort`', ['date' => $date, 'id' => $id]);
+            WHERE `date`=:date AND `id`=:id ORDER BY `sort`', ['date' => $date, \APP_FUNCTIONS_ARRAYTODATABASE_PHP_FIELD_KEY_ID => $id]);
     } catch (Exception $e) {
         return [];
     }
