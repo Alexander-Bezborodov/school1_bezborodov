@@ -123,5 +123,5 @@ try {
 
 } catch (Throwable $e) {
     http_response_code(400);
-    echo json_encode(['success' => false, 'message' => $e->getMessage()]);
+    echo json_encode([\APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_SUCCESS => false, 'message' => $e->getMessage()]);
 }
