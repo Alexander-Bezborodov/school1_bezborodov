@@ -110,7 +110,7 @@ class Bot
         // --- Обработка сообщений ---
         if (isset($update[self::FIELD_KEY_MESSAGE])) {
             $message = $update[self::FIELD_KEY_MESSAGE];
-            $chatId = $message[self::FIELD_KEY_CHAT]['id'];
+            $chatId = $message[self::FIELD_KEY_CHAT][self::FIELD_KEY_ID];
             try {
                 $this->managementMessage($chatId, $message);
             } catch (Exception $e) {
