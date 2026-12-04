@@ -26,7 +26,7 @@ class SetClassCommand
     {
         $chatId = $message[self::FIELD_KEY_CHAT]['id'];
 
-        $chatUsername = $message['chat'][self::FIELD_KEY_USERNAME] ?? '';
+        $chatUsername = $message[self::FIELD_KEY_CHAT][self::FIELD_KEY_USERNAME] ?? '';
         $isGroup = $chatId < 0;
         $groupMembers = 0;
 
