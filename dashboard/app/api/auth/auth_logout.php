@@ -17,7 +17,7 @@ try {
     }
 } catch (Exception $e) {
     echo json_encode([
-        'status' => 'error',
+        \APP_DASHBOARD_APP_API_AUTH_AUTH_LOGOUT_PHP_FIELD_KEY_STATUS => 'error',
         'message' => $e->getMessage()
     ]);
 }
