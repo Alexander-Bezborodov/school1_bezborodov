@@ -533,7 +533,7 @@ class Bot
         $url = $this->tgUrl('sendPhoto');
 
         $postFields = [
-            'chat_id' => $chatId,
+            self::FIELD_KEY_CHAT_ID => $chatId,
             'photo' => new CURLFile($filePath),
             self::FIELD_KEY_CAPTION => $caption,
             self::FIELD_KEY_PARSE_MODE => 'HTML'
