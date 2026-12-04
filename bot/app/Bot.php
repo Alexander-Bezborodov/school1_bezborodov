@@ -139,7 +139,7 @@ class Bot
 
     private function handleDynamicCallback(array $callback, string $payload)
     {
-        $chatId = $callback['message']['chat']['id'];
+        $chatId = $callback[self::FIELD_KEY_MESSAGE]['chat']['id'];
         $messageId = $callback['message'][self::FIELD_KEY_MESSAGE_ID];
 
         DB::execute("UPDATE users SET action_date=NOW(), activity_count=activity_count+1 WHERE chat_id = ?", [$chatId]);
