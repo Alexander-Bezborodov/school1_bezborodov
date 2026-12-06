@@ -1,5 +1,7 @@
 <?php
 declare(strict_types=1);
+if (!defined('APP_INDEX_PHP_FIELD_KEY_DOMAIN')) { define('APP_INDEX_PHP_FIELD_KEY_DOMAIN', 'domain'); }
+
 if (!defined('APP_INDEX_PHP_FIELD_KEY_PATH')) { define('APP_INDEX_PHP_FIELD_KEY_PATH', 'path'); }
 
 if (!defined('APP_INDEX_PHP_FIELD_KEY_POLICY_CONFIRMED')) { define('APP_INDEX_PHP_FIELD_KEY_POLICY_CONFIRMED', 'policy_confirmed'); }
@@ -68,7 +70,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_set_cookie_params([
         'lifetime' => $cookieParams['lifetime'],
         \APP_INDEX_PHP_FIELD_KEY_PATH => $cookieParams['path'] ?? '/',
-        'domain' => $cookieParams['domain'] ?? '',
+        \APP_INDEX_PHP_FIELD_KEY_DOMAIN => $cookieParams['domain'] ?? '',
         'secure' => $secure,
         'httponly' => true,
         'samesite' => 'Lax', // или 'Strict' при жёсткой политике
