@@ -30,7 +30,7 @@ $results = [
  */
 function deleteDirectory($dir, &$results) {
     if (!is_dir($dir)) {
-        $results['errors'][] = "Directory not found: $dir";
+        $results[\APP_CRON_CACHE_CACHE_CLEANER_PHP_FIELD_KEY_ERRORS][] = "Directory not found: $dir";
         return;
     }
 
