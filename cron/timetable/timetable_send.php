@@ -81,7 +81,7 @@ foreach ($users as $user) {
             ]
         ], false, $user, true, true);
 
-        DB::execute("UPDATE users SET get_timetable = 0, timetable_date = NOW() WHERE chat_id = ?", [$user['chat_id']]);
+        DB::execute("UPDATE users SET get_timetable = 0, timetable_date = NOW() WHERE chat_id = ?", [$user[\APP_CRON_TIMETABLE_TIMETABLE_SEND_PHP_FIELD_KEY_CHAT_ID]]);
 
         $results[] = [
             'chat_id' => $user['chat_id']
