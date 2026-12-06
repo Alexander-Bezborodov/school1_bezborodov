@@ -35,7 +35,7 @@ try {
     } else {
         http_response_code(401);
         echo json_encode([
-            'status' => 'error',
+            \APP_DASHBOARD_APP_API_AUTH_AUTH_PHP_FIELD_KEY_STATUS => 'error',
             \APP_DASHBOARD_APP_API_AUTH_AUTH_PHP_FIELD_KEY_CALLBACK => 'Неверный логин или ключ'
         ]);
     }
