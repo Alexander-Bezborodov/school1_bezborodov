@@ -484,7 +484,7 @@ class Bot
     {
         $data = [
             self::FIELD_KEY_CHAT_ID => $chatId,
-            'message_id' => $messageId,
+            self::FIELD_KEY_MESSAGE_ID => $messageId,
             self::FIELD_KEY_TEXT => $text,
             self::FIELD_KEY_PARSE_MODE => 'HTML'
         ];
