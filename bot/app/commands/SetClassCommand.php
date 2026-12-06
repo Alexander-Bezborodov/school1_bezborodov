@@ -135,7 +135,7 @@ class SetClassCommand
 
         // Параллели
         if (!empty($result[self::FIELD_KEY_PARALLELS])) {
-            sort($result['parallels'], SORT_NUMERIC);
+            sort($result[self::FIELD_KEY_PARALLELS], SORT_NUMERIC);
             $messageText .= "✅ Ты выбрал «" . $this->formatList($result['parallels']) . "» параллель";
         }
 
