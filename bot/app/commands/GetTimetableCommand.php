@@ -73,7 +73,7 @@ class GetTimetableCommand
                 $label = ($classActive === $c) ? "$e $c" : $c;
                 $row[] = Keyboard::button($label, "cmd:timetable_" . $c . "_" . $date, $classActive === $c ? $activeBtnBackground : null);
                 if (count($row) === 3) {
-                    $keyboard['inline_keyboard'][] = $row;
+                    $keyboard[self::FIELD_KEY_INLINE_KEYBOARD][] = $row;
                     $row = [];
                 }
             }
