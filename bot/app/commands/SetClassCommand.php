@@ -157,7 +157,7 @@ class SetClassCommand
                 $messageText .= "✅ Ты выбрал ";
 
             if (count($result[self::FIELD_KEY_CLASSES]) === 1) {
-                $messageText .= "«" . $result['classes'][0] . "» класс";
+                $messageText .= "«" . $result[self::FIELD_KEY_CLASSES][0] . "» класс";
             } else {
                 $messageText .= "«" . $this->formatList($result['classes']) . "» классы";
             }
