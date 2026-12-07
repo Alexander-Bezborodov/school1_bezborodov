@@ -153,7 +153,7 @@ class GetTimetableCommand
                 }
 
                 if ($messageId) {
-                    $this->bot->editPhotoAndCaption($chatId, $messageId, $data['file'], $header, $keyboard);
+                    $this->bot->editPhotoAndCaption($chatId, $messageId, $data[self::FIELD_KEY_FILE], $header, $keyboard);
                 } else {
                     $this->bot->sendPhotoByFilePath($chatId, $data['file'], $header, $keyboard);
                 }
