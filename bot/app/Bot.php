@@ -521,7 +521,7 @@ class Bot
 
         $result = json_decode($response, true);
 
-        return isset($result[self::FIELD_KEY_OK]) && $result['ok'];
+        return isset($result[self::FIELD_KEY_OK]) && $result[self::FIELD_KEY_OK];
     }
 
     public function sendPhotoByFilePath($chatId, string $filePath, string $caption = '', array $keyboard = null)
