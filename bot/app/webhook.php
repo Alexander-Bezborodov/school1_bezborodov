@@ -66,7 +66,7 @@ function shutdown_notify()
     } elseif ($error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_TYPE] == E_WARNING && mb_strpos($error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_MESSAGE], 'mysqli_free_result()') !== false) {
         // не интересует
     } else {
-        RegisterSiteError($error['type'], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_MESSAGE], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_FILE], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_LINE]);
+        RegisterSiteError($error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_TYPE], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_MESSAGE], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_FILE], $error[\APP_BOT_APP_WEBHOOK_PHP_FIELD_KEY_LINE]);
     }
 }
 
