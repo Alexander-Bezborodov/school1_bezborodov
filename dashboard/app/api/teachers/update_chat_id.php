@@ -97,7 +97,7 @@ try {
     echo json_encode([
         'success' => true,
         'chat_id' => $chatId,
-        'access_key' => $accessKey
+        \APP_DASHBOARD_APP_API_TEACHERS_UPDATE_CHAT_ID_PHP_FIELD_KEY_ACCESS_KEY => $accessKey
     ]);
 
 } catch (Exception $e) {
