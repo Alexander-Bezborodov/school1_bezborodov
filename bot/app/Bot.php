@@ -172,7 +172,7 @@ class Bot
                     WHERE u.chat_id = ?
                     LIMIT 1
                 ", [$chatId]);
-                $message = $callback['message'];
+                $message = $callback[self::FIELD_KEY_MESSAGE];
 
                 (new GetTimetableCommand($this))->execute($user, $message, $date, $class, $messageId);
                 break;
