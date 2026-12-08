@@ -78,7 +78,7 @@ class GetTimetableCommand
                 }
             }
             if (count($row) > 0) {
-                $keyboard['inline_keyboard'][] = $row;
+                $keyboard[self::FIELD_KEY_INLINE_KEYBOARD][] = $row;
             }
         }
 
