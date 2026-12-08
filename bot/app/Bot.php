@@ -266,7 +266,7 @@ class Bot
      */
     private function managementMessage($chatId, $message)
     {
-        $username = $message['chat']['username'] ?? '';
+        $username = $message[self::FIELD_KEY_CHAT]['username'] ?? '';
         $text = $message[self::FIELD_KEY_TEXT] ?? '';
         $textEl = trim($text);
 
