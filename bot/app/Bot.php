@@ -704,7 +704,7 @@ class Bot
                 basename($boldPath) !== $defaultBoldName;
 
             return [
-                'regular' => $regularPath,
+                self::FIELD_KEY_REGULAR => $regularPath,
                 self::FIELD_KEY_BOLD => $boldPath,
                 self::FIELD_KEY_CUSTOM => $isCustom
             ];
