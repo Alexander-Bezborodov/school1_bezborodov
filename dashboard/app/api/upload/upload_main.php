@@ -43,7 +43,7 @@ if (!$file) {
             $result_data[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_ERROR] = 'Не удалось записать файл на диск.';
             break;
         case UPLOAD_ERR_EXTENSION:
-            $result_data['error'] = 'PHP-расширение остановило загрузку файла.';
+            $result_data[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_ERROR] = 'PHP-расширение остановило загрузку файла.';
             break;
         default:
             $result_data['error'] = 'Неизвестная ошибка при загрузке файла.';
