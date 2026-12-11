@@ -228,7 +228,7 @@ final class Auth
         }
 
         // Проверяем account_id и его расшифровку
-        if (empty($_COOKIE[self::FIELD_KEY_ACCOUNT_ID]) || self::decrypt((string)$_COOKIE['account_id']) === null) {
+        if (empty($_COOKIE[self::FIELD_KEY_ACCOUNT_ID]) || self::decrypt((string)$_COOKIE[self::FIELD_KEY_ACCOUNT_ID]) === null) {
             $callbackMessage = 'Authorization has expired';
         }
 
