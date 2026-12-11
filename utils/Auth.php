@@ -134,7 +134,7 @@ final class Auth
         $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off');
         setcookie($name, '', [
             self::FIELD_KEY_EXPIRES => time() - 3600,
-            'path' => '/',
+            self::FIELD_KEY_PATH => '/',
             self::FIELD_KEY_DOMAIN => '',
             self::FIELD_KEY_SECURE => $secure,
             self::FIELD_KEY_HTTPONLY => true,
