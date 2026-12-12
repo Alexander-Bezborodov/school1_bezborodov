@@ -46,7 +46,7 @@ if (!$file) {
             $result_data[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_ERROR] = 'PHP-расширение остановило загрузку файла.';
             break;
         default:
-            $result_data['error'] = 'Неизвестная ошибка при загрузке файла.';
+            $result_data[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_ERROR] = 'Неизвестная ошибка при загрузке файла.';
             break;
     }
 } elseif (($file['size'] ?? 0) > $maxFileSize) {
