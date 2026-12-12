@@ -490,7 +490,7 @@ class Bot
         ];
 
         if ($keyboard) {
-            $data['reply_markup'] = $keyboard;
+            $data[self::FIELD_KEY_REPLY_MARKUP] = $keyboard;
         }
 
         $response = $this->relay->request(
