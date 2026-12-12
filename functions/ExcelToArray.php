@@ -39,7 +39,7 @@ function excelToArray(string $filename): array {
         $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
 
         if ($ext !== 'xlsx')
-            return ['error' => 'Файл должен быть в формате XLSX'];
+            return [\APP_FUNCTIONS_EXCELTOARRAY_PHP_FIELD_KEY_ERROR => 'Файл должен быть в формате XLSX'];
 
         if ($xlsx = SimpleXLSX::parse($filename)) {
             $rows = [];
