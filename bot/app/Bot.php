@@ -645,7 +645,7 @@ class Bot
     {
         $data = [
             'callback_query_id' => $callbackId,
-            'text' => $text,
+            self::FIELD_KEY_TEXT => $text,
             'show_alert' => $showAlert
         ];
 
