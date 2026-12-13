@@ -184,7 +184,7 @@ final class Auth
         $authKey = base64_encode($payloadJson) . "." . $signature;
 
         // Шифруем id отдельно
-        $encryptedId = self::encrypt((string)$user['id']);
+        $encryptedId = self::encrypt((string)$user[self::FIELD_KEY_ID]);
 
         $expires = time() + self::$cookieLifetime;
 
