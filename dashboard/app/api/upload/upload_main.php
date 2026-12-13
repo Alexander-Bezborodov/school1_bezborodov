@@ -50,7 +50,7 @@ if (!$file) {
             break;
     }
 } elseif (($file['size'] ?? 0) > $maxFileSize) {
-    $result_data['error'] = 'Размер файла превышает 15 МБ.';
+    $result_data[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_ERROR] = 'Размер файла превышает 15 МБ.';
 } elseif (!is_uploaded_file($file[\APP_DASHBOARD_APP_API_UPLOAD_UPLOAD_MAIN_PHP_FIELD_KEY_TMP_NAME])) {
     $result_data['error'] = 'Некорректная загрузка файла.';
 } else {
