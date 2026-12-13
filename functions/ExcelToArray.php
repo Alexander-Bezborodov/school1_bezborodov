@@ -58,7 +58,7 @@ function excelToArray(string $filename): array {
             return [\APP_FUNCTIONS_EXCELTOARRAY_PHP_FIELD_KEY_ERROR => 'Не удалось получить содержимое файла'];
 
         if ($cols_count < 100 || $rows_count < 50)
-            return ['error' => 'Таблица с данными слишком маленькая'];
+            return [\APP_FUNCTIONS_EXCELTOARRAY_PHP_FIELD_KEY_ERROR => 'Таблица с данными слишком маленькая'];
 
         // cols_count может быть больше таблицы
         for ($col = $cols_count; $col >= 0; $col--)
