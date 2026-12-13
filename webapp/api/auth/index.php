@@ -69,7 +69,7 @@ try {
         if ($attempt) {
             DB::execute(
                 "UPDATE auth_attempts SET attempts = attempts + 1, last_attempt = NOW() WHERE ip = :ip",
-                ['ip' => $ip]
+                [\APP_WEBAPP_API_AUTH_INDEX_PHP_FIELD_KEY_IP => $ip]
             );
         } else {
             DB::execute(
