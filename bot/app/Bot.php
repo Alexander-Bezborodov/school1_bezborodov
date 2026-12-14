@@ -192,7 +192,7 @@ class Bot
                     WHERE u.chat_id = ?
                     LIMIT 1
                 ", [$chatId]);
-                $message = $callback['message'];
+                $message = $callback[self::FIELD_KEY_MESSAGE];
 
                 (new GetCommonTimetableCommand($this))->execute($user, $message, $day, $class, $messageId);
                 break;
