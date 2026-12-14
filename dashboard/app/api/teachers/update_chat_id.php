@@ -28,7 +28,7 @@ $chatId = trim($_POST[\APP_DASHBOARD_APP_API_TEACHERS_UPDATE_CHAT_ID_PHP_FIELD_K
 
 if ($teacher === '') {
     http_response_code(400);
-    echo json_encode(['error' => 'Teacher name is required']);
+    echo json_encode([\APP_DASHBOARD_APP_API_TEACHERS_UPDATE_CHAT_ID_PHP_FIELD_KEY_ERROR => 'Teacher name is required']);
     exit;
 }
 
