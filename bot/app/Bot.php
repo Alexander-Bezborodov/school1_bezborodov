@@ -197,7 +197,7 @@ class Bot
                 (new GetCommonTimetableCommand($this))->execute($user, $message, $day, $class, $messageId);
                 break;
             case "common-class-timetable":
-                $message = $callback['message'];
+                $message = $callback[self::FIELD_KEY_MESSAGE];
                 $user = DB::selectOne("
                     SELECT u.*
                     FROM users u
