@@ -88,7 +88,7 @@ function excelToArray(string $filename): array {
         for ($row = 0; $row < $first_data_row; $row++)
             for ($col = 0; $col < $first_data_col; $col++)
                 if (mb_strlen(trim($rows[$row][$col])))
-                    return ['error' => "Первые $first_data_col x $first_data_row ячейки должны быть пустыми, пропущена строка"];
+                    return [\APP_FUNCTIONS_EXCELTOARRAY_PHP_FIELD_KEY_ERROR => "Первые $first_data_col x $first_data_row ячейки должны быть пустыми, пропущена строка"];
 
         // Вдруг у какого-то класса или учителя колонок <> $cols_on_class
         $class_name_row = $rows_of_class_name;
